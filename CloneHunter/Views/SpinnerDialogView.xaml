@@ -1,0 +1,24 @@
+﻿<Window x:Class="CloneHunter.Views.SpinnerDialogView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:custom="clr-namespace:LoadingSpinnerControl;assembly=LoadingSpinnerControl"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CloneHunter.Views"
+        WindowStyle="None"
+        mc:Ignorable="d"
+        Title="SpinnerDialogView"
+        WindowStartupLocation="CenterOwner"
+        Height="300" Width="400">
+    <Grid>
+        <custom:LoadingSpinner
+             Grid.Row="1"
+             Margin="10"
+             Cap="Triangle"
+             Diameter="250"
+             IsLoading="true"
+             Thickness="1"
+             Color="Black" />   
+
+    </Grid>
+</Window>
